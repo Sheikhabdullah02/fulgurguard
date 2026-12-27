@@ -1,4 +1,4 @@
-# Fulgurguard
+# Fulgurguard: solar surge protection in Simulink
 
 A Simulink model of a solar power system hit by lightning. It has two stages of surge arresters, a supercapacitor and a relay that disconnects the inverter.
 
